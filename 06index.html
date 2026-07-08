@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+<video id="video" width="400">
+<source src="video.mp4" type="video/mp4">
+</video>
+
+<br><br>
+
+<button id="play">Play</button>
+
+<button id="pause">Pause</button>
+
+<button id="volume">Mudar Volume</button>
+
+<script>
+
+const video=document.getElementById("video");
+
+document.getElementById("play").onclick=function(){
+video.play();
+}
+
+document.getElementById("pause").onclick=function(){
+video.pause();
+}
+
+document.getElementById("volume").onclick=function(){
+
+if(video.volume==1){
+video.volume=0.3;
+}else{
+video.volume=1;
+}
+
+}
+
+video.addEventListener("ended",function(){
+
+alert("Vídeo finalizado!");
+
+});
+
+</script>
+
+</body>
+</html>

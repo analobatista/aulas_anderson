@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p{
+display:none;
+}
+h2{
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Cláusula 1</h2>
+<p>Texto da cláusula 1.</p>
+
+<h2>Cláusula 2</h2>
+<p>Texto da cláusula 2.</p>
+
+<script>
+
+const titulos=document.querySelectorAll("h2");
+
+titulos.forEach(function(item){
+
+item.addEventListener("click",function(){
+
+const texto=this.nextElementSibling;
+
+if(texto.style.display==="block"){
+texto.style.display="none";
+}else{
+texto.style.display="block";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

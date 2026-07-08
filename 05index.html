@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+<textarea id="texto"></textarea>
+
+<p id="contador">0 / 200 caracteres</p>
+
+<button id="enviar">Enviar</button>
+
+<script>
+
+const area=document.getElementById("texto");
+
+const contador=document.getElementById("contador");
+
+const botao=document.getElementById("enviar");
+
+area.addEventListener("input",function(){
+
+let total=area.value.length;
+
+contador.textContent=total+" / 200 caracteres";
+
+if(total>200){
+
+contador.style.color="red";
+botao.disabled=true;
+
+}else{
+
+contador.style.color="black";
+botao.disabled=false;
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

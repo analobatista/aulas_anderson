@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+<form>
+
+<input id="tarefa">
+
+<button id="adicionar">
+Adicionar Pauta
+</button>
+
+</form>
+
+<ul id="lista"></ul>
+
+<script>
+
+const botao=document.getElementById("adicionar");
+
+botao.addEventListener("click",function(event){
+
+event.preventDefault();
+
+const input=document.getElementById("tarefa");
+
+if(input.value!=""){
+
+const li=document.createElement("li");
+
+li.textContent=input.value;
+
+document.getElementById("lista").appendChild(li);
+
+input.value="";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+<input type="text" id="pesquisa" placeholder="Pesquisar">
+
+<div class="produto">
+<h2>Notebook</h2>
+</div>
+
+<div class="produto">
+<h2>Mouse</h2>
+</div>
+
+<div class="produto">
+<h2>Teclado</h2>
+</div>
+
+<script>
+
+const input=document.getElementById("pesquisa");
+
+const produtos=document.querySelectorAll(".produto");
+
+input.addEventListener("input",function(){
+
+const texto=input.value.toLowerCase();
+
+produtos.forEach(function(produto){
+
+const nome=produto.textContent.toLowerCase();
+
+if(nome.includes(texto)){
+produto.style.display="block";
+}else{
+produto.style.display="none";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

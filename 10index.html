@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+.card{
+
+border:1px solid black;
+
+padding:20px;
+
+margin:10px;
+
+width:200px;
+
+}
+
+.fechar{
+
+float:right;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<button class="fechar">X</button>
+
+<h3>Card 1</h3>
+
+<p>Conteúdo.</p>
+
+</div>
+
+<div class="card">
+
+<button class="fechar">X</button>
+
+<h3>Card 2</h3>
+
+<p>Conteúdo.</p>
+
+</div>
+
+<script>
+
+const botoes=document.querySelectorAll(".fechar");
+
+botoes.forEach(function(botao){
+
+botao.addEventListener("click",function(){
+
+this.parentElement.remove();
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+#barra{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+height:8px;
+
+width:0;
+
+background:blue;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="barra"></div>
+
+<div style="height:3000px;">
+Conteúdo muito grande...
+</div>
+
+<script>
+
+const barra=document.getElementById("barra");
+
+window.addEventListener("scroll",function(){
+
+let topo=window.scrollY;
+
+let altura=document.documentElement.scrollHeight-window.innerHeight;
+
+let porcentagem=(topo/altura)*100;
+
+barra.style.width=porcentagem+"%";
+
+});
+
+</script>
+
+</body>
+</html>
